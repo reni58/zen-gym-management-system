@@ -76,6 +76,7 @@ Sensitive files like database credentials and API keys are not included.
 
 ## ✨ Author
 **Renisha Veigas**
+
 📧 Email: renishaveigas29@gmail.com
 
 🌐 GitHub: github.com/reni58
