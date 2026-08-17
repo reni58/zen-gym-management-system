@@ -35,37 +35,37 @@ A full-stack web application to manage gym memberships, workouts, diet plans, an
 ## 📸 Screenshots
 
 ### 🏠 Home Page
-![Home](main/images/screenshot/index.png)
+![Home](images/screenshot/index.png)
 
 ### 📝 User Registration
-![Register](images/screenshots/new_register.png)
+![Register](images/screenshot/new_register.png)
 
 ### 🔐 User Login
-![Login](images/screenshots/user_login.png)
+![Login](images/screenshot/user_login.png)
 
 ### 📦 Package Selection
-![Packages](images/screenshots/select_package.png)
+![Packages](images/screenshot/select_package.png)
 
 ### 💳 Payment Integration
-![Payment](images/screenshots/payment.png)
+![Payment](images/screenshot/payment.png)
 
 ### 📊 User Dashboard
-![Dashboard](images/screenshots/user_dashboard.png)
+![Dashboard](images/screenshot/user_dashboard.png)
 
 ### 🏋️ Workout Plan
-![Workout](images/screenshots/workout_plan.png)
+![Workout](images/screenshot/workout_plan.png)
 
 ### ⚖️ BMI Calculator
-![BMI](images/screenshots/bmi.png)
+![BMI](images/screenshot/bmi.png)
 
 ### 🥗 Diet Plan
-![Diet](images/screenshots/diet_plan.png)
+![Diet](images/screenshot/diet_plan.png)
 
 ### 🔐 Admin Login
-![Admin Login](images/screenshots/admin_login.png)
+![Admin Login](images/screenshot/admin_login.png)
 
 ### 🛠️ Admin Dashboard
-![Admin Dashboard](images/screenshots/admin_dashboard.png)
+![Admin Dashboard](images/screenshot/admin_dashboard.png)
 
 ---
 
