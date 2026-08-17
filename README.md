@@ -35,7 +35,7 @@ A full-stack web application to manage gym memberships, workouts, diet plans, an
 ## 📸 Screenshots
 
 ### 🏠 Home Page
-![Home](images/screenshots/index.png)
+![Home](main/images/screenshot/index.png)
 
 ### 📝 User Registration
 ![Register](images/screenshots/new_register.png)
