@@ -77,13 +77,15 @@ Sensitive files like database credentials and API keys are not included.
 ## ✨ Author
 **Renisha Veigas**
 📧 Email: renishaveigas29@gmail.com
+
 🌐 GitHub: github.com/reni58
+
 🔗 LinkedIn: linkedin.com/in/renisha-veigas
 
 ---
 
-## 👥 Project Contributors
-•Renisha Veigas
-•Nidisha Salian
-•Merel Riha Dsouza
+### 👥 Project Contributors
+- Renisha Veigas
+- Nidisha Salian
+- Merel Riha Dsouza
  
